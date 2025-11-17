@@ -1,0 +1,108 @@
+/* --- 1. Das Grundgerüst (FEHLTE VIELLEICHT BEI DIR) --- */
+
+body {
+    background-color: hsl(47, 88%, 63%); /* Gelber Hintergrund */
+    font-family: 'Figtree', sans-serif;  /* Schriftart */
+    
+    /* Zentriert die Karte in der Mitte des Bildschirms */
+    display:flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    margin: 0;
+}
+
+.blog-card {
+    background-color: hsl(0, 0%, 100%); /* Weiße Karte */
+    max-width: 384px;
+    width: 100%;
+    padding: 24px;
+    border-radius: 20px;
+    
+    /* Schwarzer Rand & Harter Schatten */
+    border: 1px solid #111;
+    box-shadow: 8px 8px 0px #000;
+}
+
+/* --- 2. Dein Code (Der war super!) --- */
+
+.card-image {
+    width: 100%;
+    display: block;
+    border-radius: 10px;
+    margin-bottom: 24px;
+}
+
+.tag {
+    background-color: hsl(47, 88%, 63%);
+    padding: 4px 12px;
+    border-radius: 4px;
+    font-weight: 800;
+    font-size: 12px;
+    display: inline-block;
+    margin-bottom: 12px;
+}
+
+.published-date {
+    font-size: 14px;
+    font-weight: 500;
+    color: hsl(0, 0%, 7%);
+    margin-bottom: 12px;
+}
+
+.card-title {
+    margin-bottom: 12px;
+}
+
+.card-title a {
+    text-decoration: none;
+    color: hsl(0, 0%, 7%);
+    font-weight: 800;
+    font-size: 24px;
+    transition: color 0.3s; 
+}
+
+/* Dein Hover-Effekt */
+.card-title a:hover {
+    color: hsl(47, 88%, 63%);
+    cursor: pointer;
+}
+
+.card-description {
+    color: hsl(0, 0%, 42%);
+    line-height: 1.5;
+    margin-bottom: 24px;
+}
+
+.card-author {
+    display: flex;           /* WICHTIG: Nebeneinander */
+    align-items: center;
+    gap: 12px;
+}
+
+.card-author img {
+    width: 32px;
+    height: 32px;
+}
+
+.author-name {
+    font-weight: 800;
+    font-size: 14px;
+}
+
+.attribution {
+    margin-top: 30px;
+    font-size: 12px;
+    text-align: center;
+}
+
+/* Hover-Effekt für das Learning-Label */
+.tag:hover {
+    background-color: hsl(0, 0%, 7%); /* Wird schwarz beim Drüberfahren (Gray 950) */
+    color: hsl(0, 0%, 100%);          /* Schrift wird weiß */
+    cursor: pointer;                  /* Der Mauszeiger wird zur Hand */
+    
+    /* Optional: Weicher Übergang */
+    transition: all 0.3s;
+}
